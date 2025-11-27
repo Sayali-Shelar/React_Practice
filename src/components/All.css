@@ -1,0 +1,89 @@
+*{
+    font-family: 'Times New Roman', Times, serif;
+
+}
+/* Navbar */
+.Main{
+    background-image: url('https://media.istockphoto.com/id/1219872152/vector/abstract-creative-background.jpg?s=612x612&w=0&k=20&c=hqNERUEmT9KgPCis9ZvaxemOSfFWR-oKPe3PA-nFjkY=');
+    height: auto;
+    width: 100vw;
+    background-repeat: no-repeat;
+    background-size: cover;
+    
+}
+.Mnav{
+    display: flex;
+    
+     border: 1px solid white;
+      padding: 0px;
+      position:sticky;
+      
+      
+
+}
+.nav{
+    color:rgb(135, 170, 235);
+    margin-left: 10px;
+}
+.nav:hover{
+    font-size: 2.5rem;
+}
+.nav1{
+    display: flex;
+    color: white;
+    align-items: center;
+    gap: 30%;
+    font-size: 1.3rem;
+    margin-left: 70%;
+}
+
+/* Mid */
+.p{
+    text-align: center;
+    color: white;
+    margin-top: 50px;
+}
+.name{
+    text-align: center;
+    color:rgb(135, 170, 235);
+    font-size: 3rem;
+    
+       
+  
+}
+.name:hover{
+    font-size: 4rem;
+}
+.spe{
+    color: white;
+    text-align: center;
+    font-size: 1.5rem;
+}
+.btn{
+    margin-left: 46%;
+    padding: 15px;
+    border-radius: 30px;
+    background-color: blueviolet;
+    color: white;
+    font-size: 1rem;
+}
+/* About Section */
+.about{
+    margin-top: 130px;
+    text-align: center;
+}
+.about>h1{
+    font-size: 3rem;
+    color:rgb(135, 170, 235);
+}
+.about> img{
+    
+    height: 400px;
+    width: 400px;
+}
+.aboutpara{
+    text-align: center;
+    color: white;
+    font-size: 1.5rem;
+    margin: 0% 10%;
+}
